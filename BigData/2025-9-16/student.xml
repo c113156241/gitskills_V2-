@@ -1,0 +1,12 @@
+<students>
+  <student>
+    <name>Tom</name>
+    <age>20</age>
+    <score>95</score>
+  </student>
+  <student>
+    <name>Amy</name>
+    <age>22</age>
+    <score>88</score>
+  </student>
+</students>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persons>
+    <student hash="1cdf045c1">
+        <name>Taylor</name>
+        <tel>0912-345-678</tel>
+        <mail>taylor@example.com</mail>
+    </student>
+    <student hash="2def456d2">
+        <name>Alex</name>
+        <tel>0923-456-789</tel>
+        <mail>alex@example.com</mail>
+    </student>
+    <student hash="3efg567e3">
+        <name>Sarah</name>
+        <tel>0934-567-890</tel>
+        <mail>sarah@example.com</mail>
+    </student>
+    <teacher hash="4fgh678f4">
+        <name>Johnson</name>
+        <tel>0945-678-901</tel>
+        <mail>johnson@school.edu</mail>
+    </teacher>
+</persons>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students><student id="001"><name>Alice</name><age>20</age><major>Computer Science</major></student><student id="002"><name>Bob</name><age>22</age><major>Data Science</major></student></students>
