@@ -10,3 +10,5 @@ selector = html.fromstring(page)
 # 依規則撰寫 XPath 語句
 info = selector.xpath('一段XPath語句')
 print(info)
+print(type(info))  # info 的型態
+
